@@ -1,4 +1,4 @@
-## Relatorio
+## Relatório
 
 * Uma explicacao curta sobre por que o mock ajuda no desenvolvimento paralelo.
 > O driver mock permite que o daemon sejam desenvolvidos e testados sem depender do hardware real do SmartLamp. Com isso, a equipe pode trabalhar em paralelo, simulando leituras e escritas pelo sysfs, acelerando o desenvolvimento, os testes e a depuração do software.
